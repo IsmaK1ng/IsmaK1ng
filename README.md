@@ -36,11 +36,11 @@ My goal is to write clean code, craft sharp user experiences, and build useful s
     <img src="https://skillicons.dev/icons?i=github&theme=dark" height="48" alt="GitHub" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://linkedin.com/in/ismael-arce" target="_blank">
+  <a href="https://www.linkedin.com/in/ismael-francisco-arce-76922128b/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="48" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;&nbsp;
-  <a href="mailto:ismaelarce.dev@gmail.com">
+  <a href="mailto:ismaelarce008@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="48" alt="Gmail" />
   </a>
 </p>
