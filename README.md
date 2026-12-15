@@ -2,7 +2,7 @@
   <img src="./assets/banner.png" alt="Banner" width="100%" />
 </div>
 
-<h1 align="center">Hi 👋, I'm Ismael Arce</h1>
+<h1 align="center">Hi 👋, I'm Ismael Francisco Torres Arce</h1>
 <h4 align="center">Full-Stack Web Developer</h4>
 
 <p align="center">
