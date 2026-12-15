@@ -69,3 +69,10 @@ My goal is to write clean code, craft sharp user experiences, and build useful s
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=IsmaK1ng&bg_color=0d1117&color=e5e7eb&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="Activity Graph" width="100%" />
 </p>
+
+<h3 align="center">🐍 Contribution Snake</h3>
+<hr />
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IsmaK1ng/IsmaK1ng/output/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
+</p>
